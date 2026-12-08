@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Mountain Route-Finder
 
 A desktop application built in Java 21 and JavaFX that calculates, compares, and exports optimal trailhead-to-summit mountain ascent routes over directed waypoint graphs.
@@ -182,6 +181,4 @@ The following features represent architectural stretch goals and future mileston
 - **Formal UML Class Diagram**: [docs/class-diagram.md](docs/class-diagram.md) (Interactive Mermaid) and [docs/class-diagram.puml](docs/class-diagram.puml) (PlantUML)
 - **Grading Rubric Breakdown**: [MARKING_SCHEME.md](MARKING_SCHEME.md)
 - **Viva Preparation Guide**: [docs/VIVA_PREPARATION.md](docs/VIVA_PREPARATION.md)
-=======
 # mountain-route-finder
->>>>>>> bef79b6dcd6d03f41583ea25caf0d82f8b774d15
